@@ -1,0 +1,35 @@
+section,name,open_us_engineering_roles,new_last_30_days,remote_share,snapshot_date
+role_family,Other engineering,13090,1479,0.14,2026-11-25
+role_family,"DevOps, SRE and infrastructure",6787,261,0.173,2026-11-25
+role_family,Software engineering (general),5734,432,0.138,2026-11-25
+role_family,Machine learning and AI,5411,238,0.188,2026-11-25
+role_family,Security,2337,161,0.202,2026-11-25
+role_family,Embedded and hardware,2157,163,0.041,2026-11-25
+role_family,Data engineering and analytics,1408,78,0.182,2026-11-25
+role_family,QA and test,1276,110,0.091,2026-11-25
+role_family,Full-stack,1049,54,0.168,2026-11-25
+role_family,Backend,906,56,0.215,2026-11-25
+role_family,Engineering management,670,109,0.203,2026-11-25
+role_family,Frontend,382,24,0.194,2026-11-25
+role_family,Mobile,359,31,0.178,2026-11-25
+company,Anduril Industries,3273,,,2026-11-25
+company,SpaceX,1446,,,2026-11-25
+company,JPMorganChase,589,,,2026-11-25
+company,Google,564,,,2026-11-25
+company,Apple,457,,,2026-11-25
+company,Relativity Space,437,,,2026-11-25
+company,OpenAI,414,,,2026-11-25
+company,Langan Engineering & Environmental Services,408,,,2026-11-25
+company,Accenture Federal Services,366,,,2026-11-25
+company,NVIDIA,365,,,2026-11-25
+company,"Michels Preconstruction Services, Inc.",343,,,2026-11-25
+company,Capital One,291,,,2026-11-25
+company,Booz Allen Hamilton,290,,,2026-11-25
+company,Anthropic,254,,,2026-11-25
+company,Mach Industries,237,,,2026-11-25
+company,Crusoe,229,,,2026-11-25
+company,CACI International,221,,,2026-11-25
+company,Applied Intuition,219,,,2026-11-25
+company,Leidos,212,,,2026-11-25
+company,Stripe,204,,,2026-11-25
+total,All US engineering roles,41566,3196,0.154,2026-11-25

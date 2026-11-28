@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Prepin Tech Hiring Index
+message: If you use this data, please cite it as below.
+type: dataset
+authors:
+  - name: Prepin LLC
+    website: https://prepin.ai
+url: https://prepin.ai/hiring-index/
+license: CC-BY-4.0
+date-released: 2026-11-25

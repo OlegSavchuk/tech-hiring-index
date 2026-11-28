@@ -1,0 +1,209 @@
+{
+  "edition": "2026-11",
+  "snapshotDate": "2026-11-25",
+  "method": {
+    "source": "Prepin job catalogue: public listings from company career sites and job boards, re-checked for liveness daily.",
+    "filters": "Open roles located in the United States (a US city or state, or \"United States\", in the location) whose role family is engineering or data; the \"Remote\" pseudo-employer excluded.",
+    "families": "Role families are assigned from the job title by keyword (for example \"backend\", \"iOS\", \"machine learning\"); titles with no match count as other engineering.",
+    "deduplication": "One posting per company, title and location.",
+    "newRoles": "Posted in the 30 days before the snapshot date.",
+    "remote": "Work model marked remote by the employer.",
+    "pay": "Not reported: pay ranges are not yet in the public catalogue feed."
+  },
+  "totals": {
+    "catalogueRoles": 66389,
+    "usEngineeringRoles": 41566,
+    "companiesHiring": 5213,
+    "newRolesLast30Days": 3196,
+    "remoteShare": 0.154
+  },
+  "topCompanies": [
+    {
+      "name": "Anduril Industries",
+      "slug": "anduril",
+      "count": 3273
+    },
+    {
+      "name": "SpaceX",
+      "slug": "spacex",
+      "count": 1446
+    },
+    {
+      "name": "JPMorganChase",
+      "slug": "jpmorganchase",
+      "count": 589
+    },
+    {
+      "name": "Google",
+      "slug": "google",
+      "count": 564
+    },
+    {
+      "name": "Apple",
+      "slug": "apple",
+      "count": 457
+    },
+    {
+      "name": "Relativity Space",
+      "slug": "relativity-space",
+      "count": 437
+    },
+    {
+      "name": "OpenAI",
+      "slug": "openai",
+      "count": 414
+    },
+    {
+      "name": "Langan Engineering & Environmental Services",
+      "slug": "langan-engineering-and-environmental-services",
+      "count": 408
+    },
+    {
+      "name": "Accenture Federal Services",
+      "slug": "accenture-federal-services",
+      "count": 366
+    },
+    {
+      "name": "NVIDIA",
+      "slug": "nvidia",
+      "count": 365
+    },
+    {
+      "name": "Michels Preconstruction Services, Inc.",
+      "slug": "michels-preconstruction-services",
+      "count": 343
+    },
+    {
+      "name": "Capital One",
+      "slug": "capital-one",
+      "count": 291
+    },
+    {
+      "name": "Booz Allen Hamilton",
+      "slug": "booz-allen-hamilton",
+      "count": 290
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "count": 254
+    },
+    {
+      "name": "Mach Industries",
+      "slug": "mach-industries",
+      "count": 237
+    },
+    {
+      "name": "Crusoe",
+      "slug": "crusoe",
+      "count": 229
+    },
+    {
+      "name": "CACI International",
+      "slug": "caci",
+      "count": 221
+    },
+    {
+      "name": "Applied Intuition",
+      "slug": "applied-intuition",
+      "count": 219
+    },
+    {
+      "name": "Leidos",
+      "slug": "leidos",
+      "count": 212
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "count": 204
+    }
+  ],
+  "roleFamilies": [
+    {
+      "name": "Other engineering",
+      "count": 13090,
+      "newLast30Days": 1479,
+      "remoteShare": 0.14
+    },
+    {
+      "name": "DevOps, SRE and infrastructure",
+      "count": 6787,
+      "newLast30Days": 261,
+      "remoteShare": 0.173
+    },
+    {
+      "name": "Software engineering (general)",
+      "count": 5734,
+      "newLast30Days": 432,
+      "remoteShare": 0.138
+    },
+    {
+      "name": "Machine learning and AI",
+      "count": 5411,
+      "newLast30Days": 238,
+      "remoteShare": 0.188
+    },
+    {
+      "name": "Security",
+      "count": 2337,
+      "newLast30Days": 161,
+      "remoteShare": 0.202
+    },
+    {
+      "name": "Embedded and hardware",
+      "count": 2157,
+      "newLast30Days": 163,
+      "remoteShare": 0.041
+    },
+    {
+      "name": "Data engineering and analytics",
+      "count": 1408,
+      "newLast30Days": 78,
+      "remoteShare": 0.182
+    },
+    {
+      "name": "QA and test",
+      "count": 1276,
+      "newLast30Days": 110,
+      "remoteShare": 0.091
+    },
+    {
+      "name": "Full-stack",
+      "count": 1049,
+      "newLast30Days": 54,
+      "remoteShare": 0.168
+    },
+    {
+      "name": "Backend",
+      "count": 906,
+      "newLast30Days": 56,
+      "remoteShare": 0.215
+    },
+    {
+      "name": "Engineering management",
+      "count": 670,
+      "newLast30Days": 109,
+      "remoteShare": 0.203
+    },
+    {
+      "name": "Frontend",
+      "count": 382,
+      "newLast30Days": 24,
+      "remoteShare": 0.194
+    },
+    {
+      "name": "Mobile",
+      "count": 359,
+      "newLast30Days": 31,
+      "remoteShare": 0.178
+    }
+  ],
+  "findings": [
+    "Prepin's catalogue listed 41,566 open US engineering roles at 5,213 companies on 2026-11-25.",
+    "DevOps, SRE and infrastructure was the largest specialised engineering role family with 6,787 open roles, followed by machine learning and AI with 5,411.",
+    "15% of open US engineering roles were marked remote by the employer.",
+    "3,196 of the open roles (8%) were posted in the previous 30 days.",
+    "Anduril Industries had the most open US engineering roles in the catalogue: 3,273."
+  ]
+}
